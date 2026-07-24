@@ -1,0 +1,278 @@
+/* ==========================================================
+   NOVASKY AI
+   Design System (Design Tokens)
+   Version: 2.0.0
+
+   Author: NovaSky AI Team
+
+   Purpose:
+   Centralized design tokens for the entire application.
+========================================================== */
+
+
+/* ==========================================================
+   DEFAULT (DARK THEME)
+========================================================== */
+
+:root{
+
+    /* ------------------------------
+       Brand Colors
+    ------------------------------ */
+
+    --primary-color:#5B8DEF;
+    --secondary-color:#38BDF8;
+    --accent-color:#8B5CF6;
+
+    --success-color:#22C55E;
+    --warning-color:#F59E0B;
+    --danger-color:#EF4444;
+
+    /* ------------------------------
+       Background System
+    ------------------------------ */
+
+    --background-color:#0F172A;
+    --surface-color:#1E293B;
+    --card-color:#162033;
+    --sidebar-color:#111827;
+
+    /* ------------------------------
+       Text
+    ------------------------------ */
+
+    --text-primary:#FFFFFF;
+    --text-secondary:#CBD5E1;
+    --text-muted:#94A3B8;
+
+    /* ------------------------------
+       Borders
+    ------------------------------ */
+
+    --border-color:rgba(255,255,255,.08);
+
+    /* ------------------------------
+       Glass Effect
+    ------------------------------ */
+
+    --glass-bg:rgba(255,255,255,.08);
+    --glass-border:rgba(255,255,255,.15);
+    --backdrop-blur:blur(18px);
+
+    /* ------------------------------
+       Gradient
+    ------------------------------ */
+
+    --gradient-primary:
+        linear-gradient(
+            135deg,
+            #5B8DEF,
+            #8B5CF6
+        );
+
+    /* ------------------------------
+       Typography
+    ------------------------------ */
+
+    --font-family:"Inter",sans-serif;
+
+    --font-xs:12px;
+    --font-sm:14px;
+    --font-md:16px;
+    --font-lg:20px;
+    --font-xl:24px;
+    --font-2xl:32px;
+    --font-3xl:40px;
+
+    /* ------------------------------
+       Font Weight
+    ------------------------------ */
+
+    --light:300;
+    --regular:400;
+    --medium:500;
+    --semibold:600;
+    --bold:700;
+    --extrabold:800;
+
+    /* ------------------------------
+       Spacing
+    ------------------------------ */
+
+    --space-xs:4px;
+    --space-sm:8px;
+    --space-md:12px;
+    --space-lg:16px;
+    --space-xl:24px;
+    --space-2xl:32px;
+    --space-3xl:48px;
+    --space-4xl:64px;
+
+    /* ------------------------------
+       Radius
+    ------------------------------ */
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:18px;
+    --radius-xl:24px;
+    --radius-pill:999px;
+
+    /* ------------------------------
+       Shadows
+    ------------------------------ */
+
+    --shadow-sm:
+        0 2px 8px rgba(0,0,0,.15);
+
+    --shadow-md:
+        0 8px 20px rgba(0,0,0,.20);
+
+    --shadow-lg:
+        0 18px 40px rgba(0,0,0,.35);
+
+    --shadow-glass:
+        0 8px 32px rgba(31,38,135,.25);
+
+    /* ------------------------------
+       Animation
+    ------------------------------ */
+
+    --transition-fast:.2s ease;
+    --transition-normal:.35s ease;
+    --transition-slow:.5s ease;
+
+    /* ------------------------------
+       Layout
+    ------------------------------ */
+
+    --sidebar-width:270px;
+    --header-height:80px;
+
+    /* ------------------------------
+       Z-Index
+    ------------------------------ */
+
+    --z-sidebar:100;
+    --z-header:200;
+    --z-dropdown:500;
+    --z-modal:1000;
+
+}
+
+
+
+/* ==========================================================
+   DARK
+========================================================== */
+
+html[data-theme="dark"]{
+
+    --background-color:#0F172A;
+    --surface-color:#1E293B;
+    --card-color:#162033;
+    --sidebar-color:#111827;
+
+    --text-primary:#FFFFFF;
+    --text-secondary:#CBD5E1;
+    --text-muted:#94A3B8;
+
+}
+
+
+
+/* ==========================================================
+   LIGHT
+========================================================== */
+
+html[data-theme="light"]{
+
+    --background-color:#F8FAFC;
+    --surface-color:#FFFFFF;
+    --card-color:#FFFFFF;
+    --sidebar-color:#E2E8F0;
+
+    --text-primary:#0F172A;
+    --text-secondary:#334155;
+    --text-muted:#64748B;
+
+    --border-color:rgba(15,23,42,.08);
+
+}
+
+
+
+/* ==========================================================
+   GLASS
+========================================================== */
+
+html[data-theme="glass"]{
+
+    --background-color:#0F172A;
+
+    --surface-color:
+        rgba(255,255,255,.12);
+
+    --card-color:
+        rgba(255,255,255,.08);
+
+    --sidebar-color:
+        rgba(17,24,39,.75);
+
+    --glass-bg:
+        rgba(255,255,255,.12);
+
+    --glass-border:
+        rgba(255,255,255,.20);
+
+}
+
+
+
+/* ==========================================================
+   MIDNIGHT
+========================================================== */
+
+html[data-theme="midnight"]{
+
+    --background-color:#020617;
+    --surface-color:#0B1220;
+    --card-color:#111827;
+    --sidebar-color:#000814;
+
+    --text-primary:#FFFFFF;
+    --text-secondary:#CBD5E1;
+    --text-muted:#94A3B8;
+
+}
+
+
+
+/* ==========================================================
+   AURORA
+========================================================== */
+
+html[data-theme="aurora"]{
+
+    --primary-color:#14B8A6;
+    --secondary-color:#38BDF8;
+    --accent-color:#A855F7;
+
+    --background-color:#07111F;
+    --surface-color:#132238;
+    --card-color:#182C47;
+    --sidebar-color:#091728;
+
+    --text-primary:#F8FAFC;
+    --text-secondary:#CBD5E1;
+    --text-muted:#94A3B8;
+
+    --gradient-primary:
+        linear-gradient(
+            135deg,
+            #14B8A6,
+            #38BDF8,
+            #A855F7
+        );
+
+}

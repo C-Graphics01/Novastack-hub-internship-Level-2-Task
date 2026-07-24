@@ -1,0 +1,261 @@
+/* ==========================================================
+   NOVASKY AI
+   Card Components
+========================================================== */
+
+
+/* ==========================================================
+   BASE CARD
+========================================================== */
+
+.card{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-lg);
+
+    padding:28px;
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition-normal);
+
+}
+
+.card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+
+/* ==========================================================
+   CARD TITLE
+========================================================== */
+
+.card h2{
+
+    margin-bottom:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+/* ==========================================================
+   CURRENT WEATHER
+========================================================== */
+
+.weather-card{
+
+    min-height:280px;
+
+}
+
+
+/* ==========================================================
+   AI CARD
+========================================================== */
+
+.ai-card{
+
+    border-left:5px solid var(--accent-color);
+
+}
+
+.ai-card p{
+
+    margin-bottom:10px;
+
+}
+
+
+/* ==========================================================
+   FORECAST
+========================================================== */
+
+.forecast{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+/* ==========================================================
+   HOURLY FORECAST
+========================================================== */
+
+.hourly{
+
+    overflow-x:auto;
+
+}
+
+.hourly::-webkit-scrollbar{
+
+    height:8px;
+
+}
+
+
+/* ==========================================================
+   ANALYTICS
+========================================================== */
+
+.analytics canvas{
+
+    width:100% !important;
+
+}
+
+
+/* ==========================================================
+   FAVORITES
+========================================================== */
+
+.favorites{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+/* ==========================================================
+   WEATHER NEWS
+========================================================== */
+
+.news{
+
+    display:grid;
+
+    gap:18px;
+
+}
+
+
+/* ==========================================================
+   PLACEHOLDER STATE
+========================================================== */
+
+.placeholder{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:180px;
+
+    color:var(--text-muted);
+
+}
+
+
+/* ==========================================================
+   STATUS BADGES
+========================================================== */
+
+.badge{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    padding:6px 14px;
+
+    border-radius:50px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.badge-success{
+
+    background:rgba(34,197,94,.15);
+
+    color:#22C55E;
+
+}
+
+.badge-warning{
+
+    background:rgba(245,158,11,.15);
+
+    color:#F59E0B;
+
+}
+
+.badge-danger{
+
+    background:rgba(239,68,68,.15);
+
+    color:#EF4444;
+
+}
+
+
+/* ==========================================================
+   SKELETON LOADING
+========================================================== */
+
+.skeleton{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:#1f2937;
+
+}
+
+.skeleton::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    transform:translateX(-100%);
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.08),
+        transparent
+    );
+
+    animation:skeleton-loading 1.4s infinite;
+
+}
+
+@keyframes skeleton-loading{
+
+    100%{
+
+        transform:translateX(100%);
+
+    }
+
+}

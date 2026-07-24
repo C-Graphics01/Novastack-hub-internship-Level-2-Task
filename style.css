@@ -1,0 +1,601 @@
+/* ==========================================================
+   NOVASKY AI
+   Global Styles
+   Version: 2.0.0
+
+   Author: NovaSky AI Team
+
+   Purpose:
+   Global reset, typography, reusable utilities,
+   layout foundation and theme-aware styling.
+========================================================== */
+
+
+/* ==========================================================
+   CSS RESET
+========================================================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+    color-scheme:dark;
+
+}
+
+body{
+
+    font-family:var(--font-family);
+
+    background:var(--background-color);
+
+    color:var(--text-primary);
+
+    line-height:1.6;
+
+    overflow-x:hidden;
+
+    transition:
+        background-color .35s ease,
+        color .35s ease;
+
+    animation:pageLoad .45s ease;
+
+}
+
+
+/* ==========================================================
+   SELECTION
+========================================================== */
+
+::selection{
+
+    background:
+        rgba(91,141,239,.45);
+
+    color:#fff;
+
+}
+
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:var(--surface-color);
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:
+        linear-gradient(
+            var(--primary-color),
+            var(--secondary-color)
+        );
+
+    border-radius:999px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    opacity:.9;
+
+}
+
+
+/* ==========================================================
+   TYPOGRAPHY
+========================================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    color:var(--text-primary);
+
+    font-weight:var(--bold);
+
+    line-height:1.2;
+
+    transition:color .3s ease;
+
+}
+
+h1{
+
+    font-size:var(--font-3xl);
+
+}
+
+h2{
+
+    font-size:var(--font-2xl);
+
+}
+
+h3{
+
+    font-size:var(--font-xl);
+
+}
+
+p{
+
+    color:var(--text-secondary);
+
+    font-size:var(--font-md);
+
+    transition:color .3s ease;
+
+}
+
+small{
+
+    color:var(--text-muted);
+
+}
+
+
+/* ==========================================================
+   LINKS
+========================================================== */
+
+a{
+
+    color:inherit;
+
+    text-decoration:none;
+
+}
+
+
+/* ==========================================================
+   LISTS
+========================================================== */
+
+ul,
+ol{
+
+    list-style:none;
+
+}
+
+
+/* ==========================================================
+   MEDIA
+========================================================== */
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+svg{
+
+    display:block;
+
+}
+
+
+/* ==========================================================
+   BUTTONS
+========================================================== */
+
+button{
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+    background:none;
+
+    color:inherit;
+
+    transition:
+
+        transform .25s ease,
+
+        background-color .25s ease,
+
+        color .25s ease,
+
+        box-shadow .25s ease;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+}
+
+button:active{
+
+    transform:scale(.97);
+
+}
+
+
+/* ==========================================================
+   INPUTS
+========================================================== */
+
+input,
+textarea{
+
+    border:none;
+
+    outline:none;
+
+    font-family:inherit;
+
+    background:transparent;
+
+    color:inherit;
+
+    transition:
+
+        box-shadow .3s ease,
+
+        background-color .3s ease;
+
+}
+
+input::placeholder{
+
+    color:var(--text-muted);
+
+}
+
+input:focus{
+
+    box-shadow:
+
+        0 0 0 3px
+
+        rgba(91,141,239,.25);
+
+}
+
+
+/* ==========================================================
+   APP LAYOUT
+========================================================== */
+
+.app-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+    width:100%;
+
+}
+
+
+/* ==========================================================
+   MAIN CONTENT
+========================================================== */
+
+.main-content{
+
+    flex:1;
+
+    margin-left:var(--sidebar-width);
+
+    min-height:100vh;
+
+    padding:40px;
+
+    transition:
+
+        background-color .35s ease;
+
+}
+
+
+/* ==========================================================
+   CARD SYSTEM
+========================================================== */
+
+.card{
+
+    background:var(--card-color);
+
+    border:1px solid var(--border-color);
+
+    border-radius:var(--radius-lg);
+
+    padding:24px;
+
+    margin-bottom:24px;
+
+    box-shadow:var(--shadow-md);
+
+    transition:
+
+        transform .3s ease,
+
+        box-shadow .3s ease,
+
+        background-color .35s ease,
+
+        border-color .35s ease;
+
+}
+.toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    padding: 12px 18px;
+    background: rgba(15, 23, 42, 0.95);
+    color: #fff;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    z-index: 2000;
+    font-size: 0.95rem;
+    backdrop-filter: blur(10px);
+}
+.card:hover{
+
+    transform:
+
+        translateY(-6px);
+
+    box-shadow:
+
+        var(--shadow-lg);
+
+}
+
+.card h2{
+
+    margin-bottom:20px;
+
+}
+
+
+/* ==========================================================
+   GLASS CARD
+========================================================== */
+
+.glass{
+
+    background:var(--glass-bg);
+
+    backdrop-filter:var(--backdrop-blur);
+
+    -webkit-backdrop-filter:var(--backdrop-blur);
+
+    border:1px solid var(--glass-border);
+
+}
+
+
+/* ==========================================================
+   FLEX UTILITIES
+========================================================== */
+
+.flex{
+
+    display:flex;
+
+}
+
+.flex-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.flex-between{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.flex-column{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+
+/* ==========================================================
+   GRID
+========================================================== */
+
+.grid{
+
+    display:grid;
+
+}
+
+
+/* ==========================================================
+   TEXT
+========================================================== */
+
+.text-center{
+
+    text-align:center;
+
+}
+
+.text-right{
+
+    text-align:right;
+
+}
+
+.text-muted{
+
+    color:var(--text-muted);
+
+}
+
+
+/* ==========================================================
+   SPACING
+========================================================== */
+
+.mt-1{
+
+    margin-top:8px;
+
+}
+
+.mt-2{
+
+    margin-top:16px;
+
+}
+
+.mt-3{
+
+    margin-top:24px;
+
+}
+
+.mt-4{
+
+    margin-top:32px;
+
+}
+
+.mb-1{
+
+    margin-bottom:8px;
+
+}
+
+.mb-2{
+
+    margin-bottom:16px;
+
+}
+
+.mb-3{
+
+    margin-bottom:24px;
+
+}
+
+.mb-4{
+
+    margin-bottom:32px;
+
+}
+
+
+/* ==========================================================
+   STATES
+========================================================== */
+
+.hidden{
+
+    display:none !important;
+
+}
+
+.loading{
+
+    opacity:.6;
+
+    pointer-events:none;
+
+}
+
+
+/* ==========================================================
+   FADE IN
+========================================================== */
+
+.fade-in{
+
+    animation:fadeIn .6s ease;
+
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(16px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================================
+   PAGE LOAD
+========================================================== */
+
+@keyframes pageLoad{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(12px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
